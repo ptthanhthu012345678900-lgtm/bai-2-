@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Nhớ mặt chữ Hán – Bài giảng HSK 1</title>
+<style>
+:root{--ink:#17243a;--muted:#62708a;--paper:#f5f7fc;--card:#fff;--blue:#315fce;--purple:#7652c8;--orange:#f19b45;--pink:#e8799b;--green:#269b79;--line:#e3e8f2;--shadow:0 18px 48px rgba(34,53,92,.12);--scale:1}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;font-family:Inter,"Segoe UI",Arial,sans-serif;color:var(--ink);background:#e9eef8}body{overflow:hidden}.app{height:100dvh;display:flex;flex-direction:column;padding:14px;gap:10px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:5px 6px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.2px}.brand-mark{width:38px;height:38px;border-radius:13px;background:linear-gradient(135deg,#315fce,#8b65d8);display:grid;place-items:center;color:#fff;font-size:21px;box-shadow:0 7px 16px #315fce40}.top-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.btn{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:12px;padding:10px 14px;font-size:14px;font-weight:750;cursor:pointer;box-shadow:0 3px 8px #17243a0a;transition:.15s}.btn:hover{transform:translateY(-1px);box-shadow:0 7px 15px #17243a12}.btn.primary{background:var(--blue);color:#fff;border-color:var(--blue)}.btn.active{background:#fff1d9;border-color:#f0c17e;color:#915400}.btn:disabled{opacity:.38;cursor:not-allowed;transform:none}.stage-wrap{flex:1;min-height:0;display:grid;grid-template-columns:210px minmax(0,1fr);gap:12px}.nav{background:#fff;border:1px solid var(--line);border-radius:20px;padding:12px;box-shadow:var(--shadow);display:flex;flex-direction:column;min-height:0}.nav-head{font-size:12px;font-weight:900;color:#8893a8;text-transform:uppercase;letter-spacing:1.1px;padding:8px 8px 12px}.nav-list{display:flex;flex-direction:column;gap:5px;overflow:auto}.nav-item{border:0;background:transparent;text-align:left;padding:11px 10px;border-radius:11px;color:#63708a;font-size:13px;font-weight:750;cursor:pointer;display:flex;gap:9px;align-items:center}.nav-item .num{width:23px;height:23px;border-radius:8px;background:#f0f3f9;display:grid;place-items:center;font-size:11px;flex:none}.nav-item.active{background:#edf2ff;color:#234db0}.nav-item.active .num{background:var(--blue);color:white}.nav-foot{margin-top:auto;padding:12px 8px 4px;color:#8a95a8;font-size:11px;line-height:1.5}.slide-shell{min-width:0;min-height:0;position:relative;background:var(--paper);border:1px solid #dfe5f0;border-radius:23px;box-shadow:var(--shadow);overflow:hidden}.slides{height:100%;position:relative}.slide{height:100%;width:100%;position:absolute;inset:0;padding:clamp(20px,3vw,48px);overflow:auto;display:none;animation:fade .24s ease}.slide.active{display:flex;flex-direction:column}@keyframes fade{from{opacity:.35;transform:translateY(5px)}to{opacity:1;transform:none}}.slide-kicker{font-size:calc(13px * var(--scale));font-weight:900;letter-spacing:1.5px;text-transform:uppercase;color:var(--blue);margin-bottom:10px}.slide h1{font-size:calc(clamp(42px,5.7vw,78px) * var(--scale));line-height:1.04;letter-spacing:-2px;margin:0 0 16px;font-weight:900}.slide h2{font-size:calc(clamp(30px,3.3vw,46px) * var(--scale));line-height:1.12;letter-spacing:-1px;margin:0 0 12px}.slide h3{font-size:calc(22px * var(--scale));margin:0 0 7px}.lead{font-size:calc(clamp(17px,1.7vw,23px) * var(--scale));line-height:1.55;color:#586780;max-width:900px;margin:0}.subtle{color:var(--muted)}.hero{background:radial-gradient(circle at 83% 18%,#e7dcff 0 12%,transparent 34%),radial-gradient(circle at 6% 90%,#dceaff 0 16%,transparent 36%),linear-gradient(135deg,#f9fbff,#eff3ff);justify-content:center}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center;min-height:0}.hero-stamp{width:min(100%,360px);aspect-ratio:1;border-radius:36px;background:linear-gradient(145deg,#315fce,#8664d7);box-shadow:0 25px 45px #315fce40;display:flex;align-items:center;justify-content:center;position:relative;margin:auto;transform:rotate(2deg)}.hero-stamp:before,.hero-stamp:after{content:"";position:absolute;border:2px solid #ffffff55;border-radius:28px;inset:18px}.hero-stamp:after{inset:34px}.hero-char{font-family:"Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif;color:#fff;font-size:clamp(125px,19vw,230px);font-weight:800;z-index:1;text-shadow:0 8px 20px #1a347855}.pill-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}.pill{border-radius:99px;background:#fff;padding:9px 13px;font-size:13px;font-weight:800;color:#53617b;border:1px solid var(--line)}.objectives{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}.objective{padding:16px;border-radius:17px;background:#fff;border:1px solid var(--line);box-shadow:0 8px 20px #1b31520a}.objective .emoji{font-size:25px;margin-bottom:6px}.objective b{display:block;font-size:15px;margin-bottom:4px}.objective span{font-size:13px;color:var(--muted);line-height:1.45}.callout{border-radius:17px;background:#fff5df;border:1px solid #f3dbac;padding:15px 18px;color:#77551c;font-size:15px;line-height:1.5}.component-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:18px 0}.component{border-radius:16px;padding:15px 10px;text-align:center;background:#fff;border:1px solid var(--line);box-shadow:0 7px 16px #1b31520a}.component .hanzi{font-size:clamp(35px,4vw,53px);font-weight:800;line-height:1.2}.component .label{font-size:13px;font-weight:800;margin-top:6px}.component .hint{font-size:11px;color:var(--muted);margin-top:3px}.lesson-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px}.char-card{background:#fff;border:1px solid var(--line);border-radius:19px;padding:17px;display:grid;grid-template-columns:95px minmax(0,1fr);gap:14px;align-items:center;box-shadow:0 8px 18px #1c31500a;min-height:150px;cursor:pointer;transition:.15s}.char-card:hover{transform:translateY(-2px);box-shadow:0 13px 25px #1c315018}.char-side{height:112px;border-radius:16px;display:grid;place-items:center;position:relative;overflow:hidden}.char-side .big{font-size:clamp(55px,6vw,72px);font-weight:850;line-height:1}.tone-blue{background:#eaf0ff;color:#2855bd}.tone-pink{background:#fff0f5;color:#b64870}.tone-orange{background:#fff3e5;color:#a45d16}.tone-green{background:#e8f7f1;color:#237c61}.tone-purple{background:#f2edff;color:#6847b6}.char-name{font-size:17px;font-weight:900;margin-bottom:4px}.pinyin{color:var(--blue);font-weight:850;font-size:14px}.meaning{font-size:14px;color:#4f5d75;margin:4px 0 9px}.formula{font-size:13px;font-weight:850;color:#394966;background:#f2f5fa;border-radius:9px;padding:7px 9px;display:inline-block}.memory{font-size:13px;color:#53617a;line-height:1.45;margin-top:8px}.tag{display:inline-block;border-radius:7px;padding:3px 7px;background:#f2edff;color:#6c4ab8;font-size:10px;font-weight:900;margin-left:5px;vertical-align:2px}.section-banner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px 18px;border-radius:16px;background:#eaf0ff;margin:8px 0 2px}.section-banner b{font-size:16px}.section-banner span{font-size:13px;color:#53678f}.word-pair{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.word{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;text-align:center}.word .hanzi{font-size:clamp(28px,3.5vw,43px);font-weight:900;letter-spacing:2px}.word .trans{font-size:13px;color:var(--muted);font-weight:750;margin-top:5px}.compare{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}.compare-card{display:flex;gap:15px;align-items:center;background:#fff;border:1px solid var(--line);padding:18px;border-radius:18px}.compare-card .big{font-size:72px;line-height:1;font-weight:900}.compare-card b{font-size:18px}.compare-card p{font-size:14px;color:var(--muted);margin:5px 0 0;line-height:1.45}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}.step{background:#fff;border:1px solid var(--line);border-radius:17px;padding:17px}.step-num{width:30px;height:30px;display:grid;place-items:center;border-radius:10px;background:#eaf0ff;color:var(--blue);font-weight:900;margin-bottom:10px}.step b{font-size:16px;display:block;margin-bottom:5px}.step p{font-size:13px;line-height:1.45;color:var(--muted);margin:0}.notice{padding:13px 16px;background:#eef8f4;border:1px solid #cde9dc;border-radius:14px;color:#27694f;font-size:14px;line-height:1.5;margin-top:10px}.quiz-wrap{max-width:900px;width:100%;margin:12px auto 0;background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3vw,30px);box-shadow:0 10px 24px #18304f10}.quiz-top{display:flex;justify-content:space-between;align-items:center;color:#748098;font-size:13px;font-weight:850}.progress{height:8px;border-radius:99px;background:#edf0f6;margin:12px 0 22px;overflow:hidden}.progress>div{height:100%;width:0;background:linear-gradient(90deg,var(--blue),#9a75df);border-radius:99px;transition:width .2s}.question{font-size:clamp(22px,2.7vw,34px);font-weight:900;line-height:1.25;margin:15px 0 20px}.answers{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.answer{border:2px solid var(--line);background:#f9faff;border-radius:15px;padding:16px 10px;font-size:clamp(25px,3.2vw,39px);font-weight:900;cursor:pointer;color:var(--ink);min-height:82px}.answer:hover{border-color:#8ba5ee;background:#f1f5ff}.answer.correct{background:#e9f8f0;border-color:#43b887;color:#176c4b}.answer.wrong{background:#fff0f0;border-color:#e98c8c;color:#aa3838}.feedback{margin-top:16px;padding:13px 15px;border-radius:13px;font-size:15px;line-height:1.5;display:none}.feedback.show{display:block}.feedback.ok{background:#eaf8f1;color:#216d50}.feedback.no{background:#fff3e7;color:#87551e}.quiz-controls{display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:10px}.footer-nav{display:flex;align-items:center;justify-content:space-between;padding:0 4px}.footer-nav .counter{font-size:12px;color:#6c7890;font-weight:800}.bottom-progress{height:4px;border-radius:99px;background:#dfe5f0;overflow:hidden;flex:1;margin:0 14px}.bottom-progress span{display:block;height:100%;background:var(--blue);width:0;transition:.2s}.teacher-tools{position:fixed;z-index:50;right:22px;top:85px;width:230px;background:#162744;color:#fff;border-radius:16px;box-shadow:0 18px 45px #13274855;display:none;overflow:hidden}.teacher-tools.open{display:block}.tools-head{padding:12px 14px;background:#22395f;display:flex;align-items:center;justify-content:space-between;cursor:move;font-size:13px;font-weight:900;touch-action:none}.tools-body{padding:13px;display:grid;gap:10px}.tool-row{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;color:#dce6f8}.tool-row button{border:1px solid #52688c;background:#2b4268;color:#fff;padding:6px 10px;border-radius:8px;cursor:pointer;font-weight:800}.tool-row input{width:90px}.tool-note{font-size:11px;color:#b8c8e2;line-height:1.4}.flashcard-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:20px}.flash{height:155px;perspective:800px;cursor:pointer}.flash-inner{height:100%;position:relative;transform-style:preserve-3d;transition:transform .45s}.flash.flipped .flash-inner{transform:rotateY(180deg)}.flash-face{position:absolute;inset:0;border-radius:17px;backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid var(--line);background:#fff;box-shadow:0 8px 18px #1c31500a}.flash-face.back{transform:rotateY(180deg);padding:12px;text-align:center;background:#f4f7ff}.flash-face .big{font-size:61px;font-weight:900}.flash-face .small{font-size:13px;color:var(--muted);font-weight:800}.flash-face.back b{font-size:17px}.flash-face.back p{font-size:12px;color:#586780;line-height:1.4;margin:8px 0 0}.editable[contenteditable="true"]{outline:2px dashed #f0a33c;outline-offset:3px;border-radius:4px;cursor:text}.edit-tip{position:fixed;left:50%;bottom:62px;transform:translateX(-50%);background:#fff5df;border:1px solid #f0d8a8;color:#805719;padding:8px 14px;border-radius:99px;font-size:12px;font-weight:800;z-index:60;display:none;box-shadow:0 7px 20px #17243a18}.edit-tip.show{display:block}.smallprint{font-size:12px;color:#8190a7;line-height:1.5}.hide{display:none!important}
+@media(max-width:900px){.stage-wrap{grid-template-columns:1fr}.nav{display:none}.hero-grid{grid-template-columns:1fr}.hero-stamp{width:210px}.hero-char{font-size:145px}.component-grid{grid-template-columns:repeat(3,1fr)}.flashcard-grid{grid-template-columns:repeat(3,1fr)}.objectives{grid-template-columns:1fr}.word-pair{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.app{padding:7px;gap:6px}.topbar{padding:2px}.brand{font-size:13px}.brand-mark{width:31px;height:31px}.top-actions .btn{padding:8px 9px;font-size:12px}.slide{padding:19px}.lesson-grid,.compare,.steps{grid-template-columns:1fr}.char-card{grid-template-columns:78px 1fr;padding:12px;min-height:130px}.char-side{height:90px}.char-side .big{font-size:54px}.component-grid{grid-template-columns:repeat(2,1fr)}.flashcard-grid{grid-template-columns:repeat(2,1fr)}.answers{grid-template-columns:repeat(2,1fr)}.teacher-tools{right:9px;top:70px}.footer-nav .btn{padding:8px 10px}}
+@media print{body{overflow:visible;background:white}.app{height:auto;padding:0}.topbar,.nav,.footer-nav,.teacher-tools,.edit-tip{display:none!important}.stage-wrap{display:block}.slide-shell{border:0;box-shadow:none;overflow:visible}.slide{position:relative;display:flex!important;page-break-after:always;height:100vh;overflow:hidden}.slide:not(.active){display:flex!important}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand"><div class="brand-mark">文</div><span>NHỚ MẶT CHỮ HÁN <span style="color:#8a96aa;font-weight:600">/ HSK 1</span></span></div>
+    <div class="top-actions">
+      <button class="btn" id="fontDown" title="Thu nhỏ chữ">A−</button>
+      <button class="btn" id="fontUp" title="Phóng to chữ">A+</button>
+      <button class="btn" id="toolsToggle">⚙ Công cụ GV</button>
+      <button class="btn" id="fullscreen">⛶ Toàn màn hình</button>
+    </div>
+  </header>
+  <main class="stage-wrap">
+    <aside class="nav">
+      <div class="nav-head">Nội dung bài học</div>
+      <div class="nav-list" id="navList"></div>
+      <div class="nav-foot">Dùng phím ← → để chuyển trang.<br>Nhấn vào thẻ chữ để xem mặt sau.</div>
+    </aside>
+    <section class="slide-shell"><div class="slides" id="slides">
+
+      <section class="slide hero active" data-title="Khởi động">
+        <div class="hero-grid">
+          <div>
+            <div class="slide-kicker editable" data-edit-key="s1k">BÀI HỌC NHẬP MÔN HÁN TỰ</div>
+            <h1 class="editable" data-edit-key="s1h">Nhìn chữ,<br>nhớ thật lâu!</h1>
+            <p class="lead editable" data-edit-key="s1p">Cùng khám phá 15 chữ Hán quen thuộc qua cấu tạo, hình ảnh liên tưởng và trò chơi nhận diện mặt chữ.</p>
+            <div class="pill-row"><span class="pill">👀 Quan sát</span><span class="pill">🧩 Tách chữ</span><span class="pill">🎮 Luyện tập</span></div>
+          </div>
+          <div class="hero-stamp"><div class="hero-char">汉</div></div>
+        </div>
+        <div class="objectives">
+          <div class="objective"><div class="emoji">🔍</div><b>Nhận ra bộ phận</b><span>Biết quan sát những phần quen thuộc trong chữ.</span></div>
+          <div class="objective"><div class="emoji">💡</div><b>Tạo liên tưởng</b><span>Gắn chữ với hình ảnh và một câu chuyện ngắn.</span></div>
+          <div class="objective"><div class="emoji">✍️</div><b>Nhớ và đọc đúng</b><span>Nhận diện chữ, pinyin và nghĩa cơ bản.</span></div>
+        </div>
+      </section>
+
+      <section class="slide" data-title="Khởi động: nhìn bộ phận">
+        <div class="slide-kicker">01 · KHỞI ĐỘNG</div><h2 class="editable" data-edit-key="s2h">Mắt tinh – tìm bộ phận quen thuộc</h2>
+        <p class="lead">Trong nhiều chữ Hán, một bộ phận có thể gợi ý về ý nghĩa hoặc cách đọc. Hôm nay, chúng ta thử làm “thám tử chữ Hán” nhé!</p>
+        <div class="component-grid">
+          <div class="component"><div class="hanzi">亻</div><div class="label">Bộ Nhân đứng</div><div class="hint">liên quan đến người</div></div>
+          <div class="component"><div class="hanzi">女</div><div class="label">Bộ Nữ</div><div class="hint">liên quan nữ giới</div></div>
+          <div class="component"><div class="hanzi">口</div><div class="label">Bộ Khẩu</div><div class="hint">miệng, lời nói</div></div>
+          <div class="component"><div class="hanzi">忄</div><div class="label">Tâm đứng</div><div class="hint">tâm, cảm xúc</div></div>
+          <div class="component"><div class="hanzi">氵</div><div class="label">Ba chấm thủy</div><div class="hint">liên quan đến nước</div></div>
+        </div>
+        <div class="callout"><b>Thử đoán:</b> Chữ nào có bộ 女? Chữ nào có bộ 口? Hãy quan sát trước khi xem đáp án ở các trang tiếp theo.</div>
+      </section>
+
+      <section class="slide" data-title="忙 · 吗 · 很">
+        <div class="slide-kicker">02 · TRẠNG THÁI & GIAO TIẾP</div><h2>忙 · 吗 · 很</h2>
+        <p class="lead">Nhóm chữ xuất hiện trong những câu giao tiếp rất quen thuộc.</p>
+        <div class="lesson-grid">
+          <div class="char-card" onclick="this.classList.toggle('selected')"><div class="char-side tone-blue"><span class="big">忙</span></div><div><div class="char-name">忙 <span class="pinyin">máng</span></div><div class="meaning">bận, bận rộn</div><div class="formula">忄 + 亡</div><div class="memory">忄 gợi liên tưởng đến tâm trạng. Mẹo nhớ: trong lòng có bao nhiêu việc phải lo thì thật bận!</div></div></div>
+          <div class="char-card"><div class="char-side tone-orange"><span class="big">吗</span></div><div><div class="char-name">吗 <span class="pinyin">ma</span></div><div class="meaning">trợ từ đặt cuối câu hỏi Có… không?</div><div class="formula">口 + 马</div><div class="memory">口 là miệng, 马 gợi âm. Dùng miệng đặt câu hỏi, cuối câu thêm 吗.</div></div></div>
+          <div class="char-card"><div class="char-side tone-green"><span class="big">很</span></div><div><div class="char-name">很 <span class="pinyin">hěn</span></div><div class="meaning">rất</div><div class="formula">彳 + 艮</div><div class="memory">Nhớ hình dáng hai phần: 彳 bên trái, 艮 bên phải. Đây là cách nhận diện hình thể, không cần gán nghĩa riêng cho từng phần.</div></div></div>
+          <div class="char-card" style="background:#f8faff"><div class="char-side tone-purple"><span class="big">?</span></div><div><div class="char-name">Nói thử một câu!</div><div class="meaning">Ghép các chữ vừa học thành câu giao tiếp.</div><div class="formula">你忙吗？</div><div class="memory">Nǐ máng ma? – Bạn có bận không?<br>我很忙。Wǒ hěn máng. – Tôi rất bận.</div></div></div>
+        </div>
+      </section>
+
+      <section class="slide" data-title="难 · 太">
+        <div class="slide-kicker">03 · MỨC ĐỘ</div><h2>难 · 太</h2><p class="lead">Hai chữ rất hữu ích khi nói về độ khó hoặc mức độ của sự việc.</p>
+        <div class="compare">
+          <div class="compare-card"><div class="big" style="color:#6847b6">难</div><div><b>nán · khó</b><p>Hình thể giản thể gồm 又 và 隹. Hãy nhớ hai phần như một “mảnh ghép” đặc biệt; đây là mẹo nhận diện, không phải nghĩa ghép của từng bộ phận.</p><div class="formula">又 + 隹</div></div></div>
+          <div class="compare-card"><div class="big" style="color:#bd721f">太</div><div><b>tài · quá, quá mức</b><p>Quan sát chữ 大 rồi chú ý thêm một chấm 丶 phía dưới. Mẹo hình ảnh: “đã lớn, còn thêm một chấm – thành quá mức”.</p><div class="formula">大 + 丶</div></div></div>
+        </div>
+        <div class="section-banner"><b>汉语很难吗？</b><span>Hànyǔ hěn nán ma? · Tiếng Trung có khó không?</span></div>
+        <div class="section-banner" style="background:#fff2e3"><b>不太难。</b><span>Bú tài nán. · Không quá khó.</span></div>
+        <div class="callout"><b>Nhớ nhé:</b> 太 thường đứng trước tính từ để nhấn mạnh mức độ: 太难了！(Khó quá!)</div>
+      </section>
+
+      <section class="slide" data-title="汉语 · tiếng Trung">
+        <div class="slide-kicker">04 · TỪ GHÉP</div><h2>汉语 = 汉 + 语</h2><p class="lead">“汉语” là một từ gồm hai chữ. Hãy học nhận diện từng chữ rồi ghép lại để nhớ cả từ.</p>
+        <div class="compare">
+          <div class="compare-card"><div class="big" style="color:#2855bd">汉</div><div><b>hàn · Hán</b><p>Chữ giản thể có hình dạng 氵 + 又. Học viên nên nhớ hình thể của chữ và liên hệ với từ 汉族, 汉字.</p><div class="formula">氵 + 又 · mẹo nhớ hình thể</div></div></div>
+          <div class="compare-card"><div class="big" style="color:#237c61">语</div><div><b>yǔ · lời nói, ngôn ngữ</b><p>讠 là dạng giản thể của 言 (lời nói); 吾 là phần gợi âm trong chữ.</p><div class="formula">讠 + 吾</div></div></div>
+        </div>
+        <div class="section-banner"><b>汉语</b><span>hàn yǔ · tiếng Trung</span></div>
+        <div class="word-pair">
+          <div class="word"><div class="hanzi">汉字</div><div class="trans">hàn zì · chữ Hán</div></div>
+          <div class="word"><div class="hanzi">汉族</div><div class="trans">hàn zú · dân tộc Hán</div></div>
+          <div class="word"><div class="hanzi">语言</div><div class="trans">yǔ yán · ngôn ngữ</div></div>
+          <div class="word"><div class="hanzi">汉语</div><div class="trans">hàn yǔ · tiếng Trung</div></div>
+        </div>
+      </section>
+
+      <section class="slide" data-title="爸爸 · 妈妈">
+        <div class="slide-kicker">05 · GIA ĐÌNH</div><h2>爸爸 · 妈妈</h2><p class="lead">Mẹo nhớ rất dễ: quan sát thành phần phía trước và liên tưởng đến người thân trong gia đình.</p>
+        <div class="compare">
+          <div class="compare-card" style="background:#fff8fa"><div class="big" style="color:#b64870">爸</div><div><b>bà · bố</b><p>父 có nghĩa là cha; 巴 là phần gợi âm trong chữ.</p><div class="formula">父 + 巴</div><p><b>爸爸</b> bàba · bố</p></div></div>
+          <div class="compare-card" style="background:#fff8fa"><div class="big" style="color:#b64870">妈</div><div><b>mā · mẹ</b><p>女 liên quan đến nữ giới; 马 là phần gợi âm.</p><div class="formula">女 + 马</div><p><b>妈妈</b> māma · mẹ</p></div></div>
+        </div>
+        <div class="callout">👨 爸爸 = bố &nbsp;&nbsp;&nbsp; 👩 妈妈 = mẹ<br><b>Câu mẫu:</b> 这是我爸爸。Zhè shì wǒ bàba. – Đây là bố tôi.</div>
+      </section>
+
+      <section class="slide" data-title="他 · 她 · 男">
+        <div class="slide-kicker">06 · CON NGƯỜI</div><h2>他 · 她 · 男</h2><p class="lead">Nhìn bộ phận bên trái để phân biệt nhanh hai chữ 他 và 她.</p>
+        <div class="compare">
+          <div class="compare-card"><div class="big" style="color:#2855bd">他</div><div><b>tā · anh ấy</b><p>亻 là bộ Nhân đứng, liên quan đến người; 也 là phần gợi âm.</p><div class="formula">亻 + 也</div></div></div>
+          <div class="compare-card"><div class="big" style="color:#b64870">她</div><div><b>tā · cô ấy</b><p>女 liên quan đến nữ giới; 也 là phần gợi âm.</p><div class="formula">女 + 也</div></div></div>
+        </div>
+        <div class="section-banner"><b>Chỉ cần nhìn bên trái!</b><span>亻 → 他 · người nam được nhắc đến &nbsp; | &nbsp; 女 → 她 · người nữ được nhắc đến</span></div>
+        <div class="compare">
+          <div class="compare-card"><div class="big" style="color:#a45d16">男</div><div><b>nán · nam, con trai</b><p>田 (ruộng) + 力 (sức lực). Có thể liên tưởng đến hình ảnh dùng sức lao động trên đồng ruộng – mẹo ghi nhớ quen thuộc.</p><div class="formula">田 + 力</div></div></div>
+          <div class="compare-card" style="background:#f8faff"><div style="font-size:44px">👦 👧</div><div><b>Thử nói</b><p>他是我哥哥。– Anh ấy là anh trai tôi.<br>她是我妹妹。– Cô ấy là em gái tôi.</p></div></div>
+        </div>
+      </section>
+
+      <section class="slide" data-title="哥哥 · 弟弟 · 妹妹">
+        <div class="slide-kicker">07 · ANH CHỊ EM</div><h2>哥哥 · 弟弟 · 妹妹</h2><p class="lead">Một nhóm từ nên học theo cặp đối chiếu để dễ nhớ nghĩa và mặt chữ.</p>
+        <div class="lesson-grid">
+          <div class="char-card"><div class="char-side tone-blue"><span class="big">哥</span></div><div><div class="char-name">哥 <span class="pinyin">gē</span></div><div class="meaning">anh trai</div><div class="formula">可 + 可</div><div class="memory">Quan sát hai phần 可 xếp chồng lên nhau. Hãy nhớ hình dáng đặc biệt của chữ.</div></div></div>
+          <div class="char-card"><div class="char-side tone-green"><span class="big">弟</span></div><div><div class="char-name">弟 <span class="pinyin">dì</span></div><div class="meaning">em trai</div><div class="formula">Ghi nhớ hình thể</div><div class="memory">Chữ này nên học như một hình hoàn chỉnh; đặt cạnh 哥 để nhớ theo cặp anh – em.</div></div></div>
+          <div class="char-card"><div class="char-side tone-pink"><span class="big">妹</span></div><div><div class="char-name">妹 <span class="pinyin">mèi</span></div><div class="meaning">em gái</div><div class="formula">女 + 未</div><div class="memory">女 liên quan đến nữ giới; 未 là phần gợi âm. Nhìn thấy 女 có thể nghĩ đến từ chỉ nữ giới.</div></div></div>
+          <div class="char-card" style="background:#f8faff"><div class="char-side tone-orange"><span class="big">家</span></div><div><div class="char-name">Gắn với từ gia đình</div><div class="meaning">Nghe – đọc – chỉ đúng chữ</div><div class="formula">哥哥 · 弟弟 · 妹妹</div><div class="memory">哥哥 gēge: anh trai<br>弟弟 dìdi: em trai<br>妹妹 mèimei: em gái</div></div></div>
+        </div>
+      </section>
+
+      <section class="slide" data-title="So sánh nhanh">
+        <div class="slide-kicker">08 · MẸO NHẬN DIỆN</div><h2>Những chữ cần phân biệt</h2><p class="lead">Không học từng chữ rời rạc. Hãy đặt những chữ có điểm giống nhau cạnh nhau để nhìn ra khác biệt.</p>
+        <div class="compare">
+          <div class="compare-card"><div class="big" style="color:#2855bd">他</div><div><b>亻 + 也</b><p>Bên trái là bộ Nhân đứng → liên tưởng đến người.</p></div></div>
+          <div class="compare-card"><div class="big" style="color:#b64870">她</div><div><b>女 + 也</b><p>Bên trái là bộ Nữ → liên tưởng đến nữ giới.</p></div></div>
+          <div class="compare-card"><div class="big" style="color:#b64870">妈</div><div><b>女 + 马</b><p>Chữ chỉ mẹ; phần 女 nằm bên trái.</p></div></div>
+          <div class="compare-card"><div class="big" style="color:#a45d16">妹</div><div><b>女 + 未</b><p>Chữ chỉ em gái; cũng có bộ 女.</p></div></div>
+        </div>
+        <div class="callout"><b>Thử thách 10 giây:</b> Che phần nghĩa, nhìn chữ và nói nhanh pinyin + nghĩa. Sau đó đổi vai: giáo viên đọc nghĩa, học viên chỉ đúng chữ.</div>
+      </section>
+
+      <section class="slide" data-title="Thẻ lật ghi nhớ">
+        <div class="slide-kicker">09 · HỌC QUA TRÒ CHƠI</div><h2>Lật thẻ – nhớ chữ thật nhanh</h2><p class="lead">Học viên chọn một thẻ, đọc chữ Hán, sau đó bấm để lật xem pinyin và nghĩa.</p>
+        <div class="flashcard-grid" id="flashGrid"></div>
+        <p class="smallprint" style="margin-top:15px">Gợi ý tổ chức: chia lớp thành 2 đội; mỗi lượt một bạn lật thẻ và đọc to. Đọc đúng được 1 điểm, nói được một câu có từ đó được thêm 1 điểm.</p>
+      </section>
+
+      <section class="slide" data-title="Luyện ghép từ">
+        <div class="slide-kicker">10 · ĐỌC TỪ VÀ CÂU</div><h2>Ghép chữ thành từ quen thuộc</h2><p class="lead">Đọc theo nhịp: nhìn chữ → đọc pinyin → nói nghĩa tiếng Việt.</p>
+        <div class="word-pair">
+          <div class="word"><div class="hanzi">很忙</div><div class="trans">hěn máng · rất bận</div></div>
+          <div class="word"><div class="hanzi">很难</div><div class="trans">hěn nán · rất khó</div></div>
+          <div class="word"><div class="hanzi">太难</div><div class="trans">tài nán · quá khó</div></div>
+          <div class="word"><div class="hanzi">汉语</div><div class="trans">hàn yǔ · tiếng Trung</div></div>
+          <div class="word"><div class="hanzi">爸爸</div><div class="trans">bàba · bố</div></div>
+          <div class="word"><div class="hanzi">妈妈</div><div class="trans">māma · mẹ</div></div>
+          <div class="word"><div class="hanzi">哥哥</div><div class="trans">gēge · anh trai</div></div>
+          <div class="word"><div class="hanzi">弟弟</div><div class="trans">dìdi · em trai</div></div>
+          <div class="word"><div class="hanzi">妹妹</div><div class="trans">mèimei · em gái</div></div>
+          <div class="word"><div class="hanzi">他 / 她</div><div class="trans">tā · anh ấy / cô ấy</div></div>
+        </div>
+        <div class="callout"><b>Đọc câu:</b><br>我爸爸很忙。Wǒ bàba hěn máng. – Bố tôi rất bận.<br>汉语太难吗？Hànyǔ tài nán ma? – Tiếng Trung khó quá phải không?</div>
+      </section>
+
+      <section class="slide" data-title="Kiểm tra nhanh">
+        <div class="slide-kicker">11 · KIỂM TRA CUỐI BÀI</div><h2>Thử tài nhớ mặt chữ!</h2><p class="lead">Chọn chữ đúng với câu hỏi. Mỗi câu có phản hồi ngay để học viên tự kiểm tra.</p>
+        <div class="quiz-wrap">
+          <div class="quiz-top"><span id="qCount">CÂU 1 / 8</span><span id="score">Điểm: 0</span></div>
+          <div class="progress"><div id="qProgress"></div></div>
+          <div class="question" id="question">Chữ nào có bộ Tâm đứng 忄?</div>
+          <div class="answers" id="answers"></div>
+          <div class="feedback" id="feedback"></div>
+          <div class="quiz-controls"><button class="btn" id="restartQuiz">↻ Làm lại</button><button class="btn primary" id="nextQuestion" disabled>Câu tiếp theo →</button></div>
+        </div>
+      </section>
+
+      <section class="slide" data-title="Tổng kết">
+        <div class="slide-kicker">12 · GHI NHỚ</div><h2>Hôm nay chúng ta đã làm được gì?</h2><p class="lead">15 chữ Hán – chia thành những nhóm nhỏ để học nhẹ nhàng và dễ nhớ hơn.</p>
+        <div class="steps">
+          <div class="step"><div class="step-num">1</div><b>Nhận diện</b><p>Nhìn ra các bộ phận thường gặp như 亻, 女, 口, 忄, 氵.</p></div>
+          <div class="step"><div class="step-num">2</div><b>Liên tưởng</b><p>Gắn hình dáng chữ với một câu chuyện ngắn, dễ hình dung.</p></div>
+          <div class="step"><div class="step-num">3</div><b>Ôn tập</b><p>Nhìn chữ để đọc; nghe nghĩa để chỉ đúng chữ; ghép chữ thành từ.</p></div>
+        </div>
+        <div class="callout"><b>Vé ra cửa – trả lời miệng:</b><br>① Chữ nào có bộ 女? &nbsp; ② 他 và 她 khác nhau ở đâu? &nbsp; ③ Hãy đọc một từ có chữ 汉. &nbsp; ④ Nói một câu có 很忙 hoặc 很难.</div>
+        <p class="smallprint" style="margin-top:18px">Ghi chú cho giáo viên: Các cách tách như 忄 + 亡, 口 + 马… giúp nhận diện cấu tạo và ghi nhớ. Một số phần chỉ gợi âm hoặc là mẹo liên tưởng hình thể, không nên hiểu rằng từng phần đều mang nghĩa tạo thành nghĩa của cả chữ.</p>
+      </section>
+    </div></section>
+  </main>
+  <div class="footer-nav">
+    <button class="btn" id="prev">← Trang trước</button>
+    <div class="bottom-progress"><span id="bottomBar"></span></div>
+    <span class="counter" id="slideCount">1 / 12</span>
+    <button class="btn primary" id="next">Trang tiếp →</button>
+  </div>
+</div>
+
+<div class="teacher-tools" id="teacherTools">
+  <div class="tools-head" id="toolsDrag"><span>⚙ BẢNG CÔNG CỤ GIÁO VIÊN</span><span>⠿</span></div>
+  <div class="tools-body">
+    <div class="tool-row"><span>Chế độ chỉnh sửa</span><button id="editToggle">Tắt</button></div>
+    <div class="tool-row"><span>Cỡ chữ</span><span><button id="toolSmaller">A−</button> <button id="toolBigger">A+</button></span></div>
+    <div class="tool-row"><span>Lưu nội dung sửa</span><button id="saveEdits">Lưu</button></div>
+    <div class="tool-row"><span>Khôi phục nội dung gốc</span><button id="resetEdits">Đặt lại</button></div>
+    <div class="tool-row"><span>In / lưu PDF</span><button id="printPage">In bài</button></div>
+    <div class="tool-note">Kéo thanh tiêu đề để di chuyển bảng. Bật chỉnh sửa rồi bấm trực tiếp vào phần chữ muốn thay đổi. Nội dung đã lưu sẽ còn khi mở lại trên cùng trình duyệt.</div>
+  </div>
+</div>
+<div class="edit-tip" id="editTip">✎ Chế độ chỉnh sửa đang bật – bấm vào chữ để sửa trực tiếp</div>
+
+<script>
+const slides=[...document.querySelectorAll('.slide')];
+const navList=document.getElementById('navList');
+let current=0, scale=1, editing=false;
+slides.forEach((s,i)=>{const b=document.createElement('button');b.className='nav-item'+(i===0?' active':'');b.innerHTML=`<span class="num">${String(i+1).padStart(2,'0')}</span><span>${s.dataset.title}</span>`;b.addEventListener('click',()=>go(i));navList.appendChild(b)});
+const navItems=[...document.querySelectorAll('.nav-item')];
+function go(n){current=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,i)=>s.classList.toggle('active',i===current));navItems.forEach((b,i)=>b.classList.toggle('active',i===current));document.getElementById('slideCount').textContent=`${current+1} / ${slides.length}`;document.getElementById('bottomBar').style.width=`${(current+1)/slides.length*100}%`;document.getElementById('prev').disabled=current===0;document.getElementById('next').disabled=current===slides.length-1;slides[current].scrollTop=0;}
+document.getElementById('prev').onclick=()=>go(current-1);document.getElementById('next').onclick=()=>go(current+1);
+document.addEventListener('keydown',e=>{if(e.target.isContentEditable)return;if(e.key==='ArrowRight'||e.key==='PageDown'){go(current+1)}if(e.key==='ArrowLeft'||e.key==='PageUp'){go(current-1)}if(e.key==='Home'){go(0)}if(e.key==='End'){go(slides.length-1)}});
+function setScale(v){scale=Math.max(.85,Math.min(1.25,v));document.documentElement.style.setProperty('--scale',scale)}
+document.getElementById('fontUp').onclick=()=>setScale(scale+.05);document.getElementById('fontDown').onclick=()=>setScale(scale-.05);document.getElementById('toolBigger').onclick=()=>setScale(scale+.05);document.getElementById('toolSmaller').onclick=()=>setScale(scale-.05);
+document.getElementById('fullscreen').onclick=async()=>{try{if(!document.fullscreenElement)await document.documentElement.requestFullscreen();else await document.exitFullscreen()}catch(e){alert('Trình duyệt chưa hỗ trợ chế độ toàn màn hình.')}};
+const tools=document.getElementById('teacherTools');document.getElementById('toolsToggle').onclick=()=>tools.classList.toggle('open');
+// Drag teacher toolbox by its header.
+const drag=document.getElementById('toolsDrag');let dragging=false,dx=0,dy=0;drag.addEventListener('pointerdown',e=>{dragging=true;const r=tools.getBoundingClientRect();dx=e.clientX-r.left;dy=e.clientY-r.top;drag.setPointerCapture(e.pointerId)});drag.addEventListener('pointermove',e=>{if(!dragging)return;tools.style.left=Math.max(0,e.clientX-dx)+'px';tools.style.top=Math.max(0,e.clientY-dy)+'px';tools.style.right='auto'});drag.addEventListener('pointerup',()=>dragging=false);drag.addEventListener('pointercancel',()=>dragging=false);
+const editables=[...document.querySelectorAll('.editable, .slide h2, .slide h3, .slide p, .slide .callout, .slide .slide-kicker, .slide .pill, .char-card .big, .char-card .char-name, .char-card .meaning, .char-card .formula, .char-card .memory, .compare-card .big, .compare-card b, .compare-card p, .compare-card .formula, .component .hanzi, .component .label, .component .hint, .section-banner b, .section-banner span, .word .hanzi, .word .trans, .step .step-num, .step b, .step p, .objective .emoji, .objective b, .objective span')];
+editables.forEach((el,i)=>{if(!el.dataset.editKey)el.dataset.editKey='block'+i});
+function toggleEdit(){editing=!editing;editables.forEach(el=>{el.contentEditable=editing?'true':'false'});document.getElementById('editToggle').textContent=editing?'Bật':'Tắt';document.getElementById('editToggle').classList.toggle('active',editing);document.getElementById('editTip').classList.toggle('show',editing);}
+document.getElementById('editToggle').onclick=toggleEdit;
+function saveEdits(){const data={};editables.forEach(el=>{data[el.dataset.editKey]=el.innerHTML});localStorage.setItem('hanziLessonEdits',JSON.stringify(data));const b=document.getElementById('saveEdits');b.textContent='Đã lưu ✓';setTimeout(()=>b.textContent='Lưu',1300)}
+document.getElementById('saveEdits').onclick=saveEdits;
+function loadEdits(){try{const data=JSON.parse(localStorage.getItem('hanziLessonEdits')||'{}');editables.forEach(el=>{if(data[el.dataset.editKey]!==undefined)el.innerHTML=data[el.dataset.editKey]})}catch(e){}}
+loadEdits();
+document.getElementById('resetEdits').onclick=()=>{if(confirm('Khôi phục các phần đã chỉnh sửa về nội dung gốc?')){localStorage.removeItem('hanziLessonEdits');location.reload()}};
+document.getElementById('printPage').onclick=()=>window.print();
+const flashData=[['忙','máng','bận','忄 + 亡'],['吗','ma','trợ từ hỏi','口 + 马'],['很','hěn','rất','彳 + 艮'],['汉','hàn','Hán','氵 + 又'],['语','yǔ','ngôn ngữ','讠 + 吾'],['难','nán','khó','又 + 隹'],['太','tài','quá, quá mức','大 + 丶'],['爸','bà','bố','父 + 巴'],['妈','mā','mẹ','女 + 马'],['他','tā','anh ấy','亻 + 也'],['她','tā','cô ấy','女 + 也'],['男','nán','nam, con trai','田 + 力'],['哥','gē','anh trai','可 + 可'],['弟','dì','em trai','ghi nhớ hình thể'],['妹','mèi','em gái','女 + 未']];
+const flashGrid=document.getElementById('flashGrid');flashData.forEach(([c,p,m,f])=>{const el=document.createElement('div');el.className='flash';el.innerHTML=`<div class="flash-inner"><div class="flash-face"><div class="big">${c}</div><div class="small">Chạm để lật thẻ ↻</div></div><div class="flash-face back"><b>${p} · ${m}</b><p>${f}</p></div></div>`;el.onclick=()=>el.classList.toggle('flipped');flashGrid.appendChild(el)});
+const questions=[
+ {q:'Chữ nào có bộ Tâm đứng 忄?',a:['忙','吗','男'],c:'忙',why:'忙 = 忄 + 亡. 忄 là bộ Tâm đứng.'},
+ {q:'Chữ nào có bộ Khẩu 口?',a:['妈','吗','妹'],c:'吗',why:'吗 = 口 + 马. Chữ 吗 thường đứng cuối câu hỏi.'},
+ {q:'Chữ nào có bộ Nữ 女 và nghĩa là “cô ấy”?',a:['他','她','很'],c:'她',why:'她 = 女 + 也, đọc là tā, nghĩa là cô ấy.'},
+ {q:'Chữ nào được ghi nhớ bằng cách ghép 田 + 力?',a:['男','太','爸'],c:'男',why:'男 = 田 + 力. Có thể liên tưởng đến sức lao động trên đồng ruộng.'},
+ {q:'Chữ nào có bộ Ngôn 讠?',a:['汉','语','忙'],c:'语',why:'语 có bộ 讠, liên quan đến lời nói và ngôn ngữ.'},
+ {q:'Chữ nào có thành phần 女 + 马?',a:['妹','妈','她'],c:'妈',why:'妈 = 女 + 马, nghĩa là mẹ.'},
+ {q:'Chữ nào có hình dáng 大 + một chấm 丶?',a:['太','难','很'],c:'太',why:'太 có thể quan sát như 大 + 丶.'},
+ {q:'Chữ nào có nghĩa là “em gái”?',a:['弟','哥','妹'],c:'妹',why:'妹 đọc là mèi, nghĩa là em gái.'}
+];
+let qi=0,score=0,answered=false;const qEl=document.getElementById('question'),aEl=document.getElementById('answers'),fb=document.getElementById('feedback'),nextQ=document.getElementById('nextQuestion');
+function renderQ(){answered=false;const q=questions[qi];document.getElementById('qCount').textContent=`CÂU ${qi+1} / ${questions.length}`;document.getElementById('score').textContent=`Điểm: ${score}`;document.getElementById('qProgress').style.width=`${qi/questions.length*100}%`;qEl.textContent=q.q;aEl.innerHTML='';fb.className='feedback';fb.textContent='';nextQ.disabled=true;nextQ.textContent='Câu tiếp theo →';nextQ.onclick=advanceQuiz;const shuffled=[...q.a].sort(()=>Math.random()-.5);shuffled.forEach(ans=>{const b=document.createElement('button');b.className='answer';b.textContent=ans;b.onclick=()=>choose(ans,b);aEl.appendChild(b)})}
+function choose(ans,btn){if(answered)return;answered=true;const q=questions[qi];[...aEl.children].forEach(b=>{b.disabled=true;if(b.textContent===q.c)b.classList.add('correct')});if(ans===q.c){score++;fb.className='feedback show ok';fb.textContent='Chính xác! '+q.why}else{btn.classList.add('wrong');fb.className='feedback show no';fb.textContent='Chưa đúng. Đáp án là '+q.c+'. '+q.why}document.getElementById('score').textContent=`Điểm: ${score}`;document.getElementById('qProgress').style.width=`${(qi+1)/questions.length*100}%`;nextQ.disabled=false;nextQ.textContent=qi===questions.length-1?'Xem kết quả':'Câu tiếp theo →'}
+function restart(){qi=0;score=0;renderQ()}
+function advanceQuiz(){if(qi<questions.length-1){qi++;renderQ()}else{qEl.textContent=`Bạn đạt ${score}/${questions.length} điểm!`;aEl.innerHTML='';fb.className='feedback show '+(score>=6?'ok':'no');fb.textContent=score>=6?'Rất tốt! Hãy tiếp tục luyện đọc và viết các chữ nhé.':'Cùng lật thẻ ôn tập rồi thử lại nhé!';nextQ.textContent='Làm lại';nextQ.disabled=false;nextQ.onclick=restart}}
+document.getElementById('restartQuiz').onclick=restart;renderQ();go(0);
+</script>
+</body>
+</html>
